@@ -41,8 +41,6 @@ Target: `Churn` (0 = stays, 1 = leaves).
 
 ## Results
 
-Test accuracy: **[ACCURACY]%**
-
 Run `python MLProjChurn.py` to see the full classification report and confusion matrix.
 
 ## How to run
